@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Student Portal</h2>
+    <div>
+        <a href="#home" data-link>Home</a>
+        <a href="#register" data-link>Register</a>
+        <a href="#students" data-link>Students</a>
+    </div>
+</nav>
+
+<main>
+    <section id="home" class="page">
+        <h1>Welcome to Student Portal</h1>
+        <p>Register and manage student details easily.</p>
+        <button onclick="navigate('register')">Register Now</button>
+    </section>
+
+    <section id="register" class="page">
+        <h1>Student Registration</h1>
+
+        <form id="studentForm">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+
+            <input type="password" id="password"
+                   placeholder="Password">
+
+            <div id="strength"></div>
+
+            <input type="password" id="confirm"
+                   placeholder="Confirm Password">
+
+            <span id="error"></span>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <section id="students" class="page">
+        <h1>Registered Students</h1>
+        <ul id="studentList"></ul>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
